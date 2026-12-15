@@ -3,7 +3,7 @@
 :root{font:700 16px Nunito,system-ui,sans-serif;color:#fff4dc;color-scheme:dark;background:#00363b}
 *{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0}iframe{display:block;width:100vw;height:100dvh;border:0}
-#gate{height:100dvh;min-height:450px;position:relative;overflow:hidden;background:linear-gradient(90deg,rgba(0,32,37,.56),rgba(0,41,46,.2) 32%,transparent 46%),url(kerstavond.webp) center center/cover no-repeat}
+#gate{height:100dvh;min-height:450px;position:relative;overflow:hidden;background:linear-gradient(90deg,rgba(0,32,37,.56),rgba(0,41,46,.2) 32%,transparent 46%),url(kerstman-2026.jpg) center center/cover no-repeat}
 .card{position:absolute;width:37%;left:2%;top:47%;transform:translateY(-50%);text-align:center;isolation:isolate}
 .card::before,.card::after{position:absolute;content:"✦";font-size:clamp(20px,3vw,60px);color:#ffdc75;animation:twinkle 3s ease-in-out infinite alternate;left:2%;top:10%;z-index:-1}
 .card::after{left:91%;top:23%;animation-delay:-2s}
@@ -23,5 +23,5 @@ button:disabled{opacity:.7}
 @keyframes twinkle{to{opacity:.28;transform:rotate(50deg) scale(.5)}}
 @media(min-aspect-ratio:19/10){#gate{background-position:center 25%}.card{width:36%;top:50%}form{padding:2vh 2vw}h1{margin:1vh 0 3vh}}
 @media(max-aspect-ratio:3/2){#gate{background-position:42% center}.card{left:1%;width:41%}form{width:85%}}
-@media(max-aspect-ratio:5/4){#gate{background:linear-gradient(transparent 27%,#002e35ed 54%,#00373b 70%),url(kerstavond.webp) 100% top/auto 60% no-repeat}.card{top:auto;bottom:5%;left:5%;width:90%;transform:none}.eyebrow{font-size:13px}h1{font-size:min(10vw,6.6vh);margin:2vh 0 3vh}small{margin-top:1.5vh}form{padding:2.4vh}input,button{height:44px}}
+@media(max-aspect-ratio:5/4){#gate{background:linear-gradient(transparent 27%,#002e35ed 54%,#00373b 70%),url(kerstman-2026.jpg) 79% top/auto 60% no-repeat}.card{top:auto;bottom:5%;left:5%;width:90%;transform:none}.eyebrow{font-size:13px}h1{font-size:min(10vw,6.6vh);margin:2vh 0 3vh}small{margin-top:1.5vh}form{padding:2.4vh}input,button{height:44px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
