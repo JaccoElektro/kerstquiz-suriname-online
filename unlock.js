@@ -5,7 +5,7 @@ const error=document.getElementById('error');
 const submit=document.getElementById('submit');
 const bytes=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 form.addEventListener('submit',async e=>{
-  e.preventDefault();error.textContent='';submit.disabled=true;
+  e.preventDefault();error.textContent='';submit.disabled=true;const original=submit.innerHTML;submit.textContent='Quiz laden…';
   try{
     if(!crypto.subtle)throw new Error('HTTPS is nodig om de quiz te openen.');
     const response=await fetch('quiz.enc.json',{cache:'no-store'});
@@ -20,5 +20,5 @@ form.addEventListener('submit',async e=>{
     frame.srcdoc=new TextDecoder().decode(clear);
     frame.hidden=false;document.getElementById('gate').hidden=true;pin.value='';
   }catch(e){error.textContent=e.message||'Openen mislukt.';pin.select();}
-  finally{submit.disabled=false;}
+  finally{submit.disabled=false;submit.innerHTML=original;}
 });
