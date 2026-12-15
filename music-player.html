@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muziekspeler · Quizmaster</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#163b37;color:#fff0d4;font:16px system-ui,sans-serif}
+main{padding:18px}h1{font-size:23px;margin:0 0 8px}p{color:#c6d9cd;margin:0 0 14px;line-height:1.45}
+iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:#102722}
+</style>
+</head>
+<body>
+<main><h1>Muziekspeler voor de quizmaster</h1>
+<p>Houd dit venster op de laptop. Laat de quiz op de tv staan.</p>
+<div id="player"></div></main>
+<script>
+const params=new URLSearchParams(location.search);
+const id=params.get('id')||'';
+const start=Math.max(0,Math.floor(Number(params.get('start'))||0));
+const end=Math.max(start+1,Math.min(start+60,Math.floor(Number(params.get('end'))||start+8)));
+const box=document.getElementById('player');
+if(/^[A-Za-z0-9_-]{11}$/.test(id)){
+  const frame=document.createElement('iframe');
+  frame.title='YouTube-muziekfragment';
+  frame.src='https://www.youtube-nocookie.com/embed/'+id+'?start='+start+'&end='+end+'&autoplay=1';
+  frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;
+  box.append(frame);
+}else box.textContent='Geen geldig muziekfragment opgegeven.';
+</script>
+</body>
+</html>
