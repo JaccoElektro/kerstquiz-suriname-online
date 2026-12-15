@@ -1,4 +1,4 @@
-# De Tropische Kerstquiz
+# DE KERSQUIZ editie 2026
 
 Deze website bevat een toegangsscherm en een versleutelde quizbundel. Open de Pages-site en vul de gedeelde pincode in. De code staat niet in deze repository.
 
