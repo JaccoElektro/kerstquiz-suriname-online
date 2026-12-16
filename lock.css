@@ -17,7 +17,7 @@ input,button{font:650 clamp(18px,1.65vw,34px) Fredoka;border:0;width:100%;border
 input{padding:0 1.5em 0 1.92em;text-align:center;letter-spacing:.42em;color:#fff4de;background:#042226;border:2px solid #73ccc2}
 input:focus{outline:2px solid #ffdc72;outline-offset:2px}
 button{color:#442111;background:linear-gradient(#ffe780,#ffb73a);box-shadow:0 4px #aa5728;cursor:pointer}
-button:hover{filter:brightness(1.1);transform:translateY(-2px)}
+button:hover{filter:brightness(1.1)}
 button:disabled{opacity:.7}
 #error{color:#ffe7a7}#error:empty{display:none}
 @keyframes twinkle{to{opacity:.28;transform:rotate(50deg) scale(.5)}}
